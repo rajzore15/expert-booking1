@@ -1,0 +1,2 @@
+# This file is not needed for Render deployment
+# Render will use package.json scripts directly
